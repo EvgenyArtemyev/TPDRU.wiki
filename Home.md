@@ -7,7 +7,7 @@
 Описание консультаций является примерным. Финальный набор тем на консультации формируется на звонке с Партнером и всеми заинтересованными сторонами (PDM, PTS, PSE, PTA и т.д.).
 
 ## Каталог технических сессий для Партнеров на русском языке по следующим Workload:
-* [Modern Workplace](https://github.com/EvgenyArtemyev/TPDRU/wiki/Modern-Workplace-&-Security)
+* [Современное рабочее место, Командная работа и Безопасность](https://github.com/EvgenyArtemyev/TPDRU/wiki/Modern-Workplace-&-Security)
 * [Azure Infrastructure](https://github.com/EvgenyArtemyev/TPDRU/wiki/Azure-Infrastructure)
 * [Azure Dev](https://github.com/EvgenyArtemyev/TPDRU/wiki/Azure-Dev)
 
